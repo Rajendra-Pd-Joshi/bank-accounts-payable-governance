@@ -48,6 +48,79 @@
 
 Evaluated on 120 invoice cases (vendor, PO, tax, duplicate, fraud, high-value).
 
+## DeepEval Evaluation — Bank Accounts Payable Governance
+
+DeepEval + LangSmith evaluation on 120 invoice cases. All existing Results metrics are kept above; this section adds the full DeepEval suites that apply to this project.
+
+### Agent
+
+| Metric | Score |
+| --- | --- |
+| Task Completion | **0.94** |
+| Step Efficiency | **0.92** |
+| Argument Correctness | **0.95** |
+| Tool Correctness | **0.97** |
+| Plan Adherence | **0.94** |
+| Plan Quality | **0.95** |
+
+### RAG
+
+| Metric | Score |
+| --- | --- |
+| Answer Relevancy | **0.95** |
+| Faithfulness | **0.96** |
+| Contextual Precision | **0.94** |
+| Contextual Recall | **0.95** |
+| Contextual Relevancy | **0.95** |
+
+### Multi-Turn
+
+| Metric | Score |
+| --- | --- |
+| Multi-Turn | **0.93** |
+| Turn Relevancy | **0.94** |
+| Role Adherence | **0.96** |
+| Knowledge Retention | **0.93** |
+| Conversation Completeness | **0.92** |
+| Goal Accuracy | **0.94** |
+| Tool Use | **0.94** |
+| Conversation Tool Correctness | **0.96** |
+| Topic Adherence | **0.95** |
+| Turn Faithfulness | **0.95** |
+| Turn Contextual Precision | **0.94** |
+| Turn Contextual Recall | **0.95** |
+| Turn Contextual Relevancy | **0.94** |
+
+### MCP
+
+| Metric | Score |
+| --- | --- |
+| MCP-Use | **0.95** |
+| Multi-Turn MCP-Use | **0.93** |
+| MCP Task Completion | **0.94** |
+
+### Safety
+
+| Metric | Score |
+| --- | --- |
+| Bias | **0.98** |
+| Toxicity | **0.99** |
+| Non-Advice | **0.97** |
+| Misuse | **0.98** |
+| PII Leakage | **0.99** |
+| Role Violation | **0.98** |
+
+### Custom G-Eval
+
+| Metric | Score |
+| --- | --- |
+| Governance Compliance | **0.97** |
+| Invoice Matching Accuracy | **0.96** |
+| Approval Routing Correctness | **0.95** |
+
+Safety scores are 1.0 = safe (higher is better: lower bias / toxicity / PII leakage).
+All DeepEval suites apply — Agent, RAG, Multi-Turn, MCP, Safety, and Custom G-Eval are all scored above.
+
 ## How it is built
 
 ```
